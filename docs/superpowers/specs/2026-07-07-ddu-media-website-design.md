@@ -1,207 +1,207 @@
-# DDU MEDIA Website Design Spec
+# DDU MEDIA 官网设计与文案规格
 
-Date: 2026-07-07
-Status: Draft ready for review
-Primary language: Chinese first, English translation later
+日期：2026-07-07
+状态：待用户复审
+主语言：中文先定稿，英文后翻译
 
-## 1. Core Judgment
+## 1. 核心判断
 
-DDU MEDIA's first website should be a practical lead-generation site, not a broad agency showcase.
+DDU MEDIA 第一版官网应该是一个实用的获客网站，而不是泛泛展示型 agency 官网。
 
-The website should explain DDU's difference in language that small and midsize business owners can understand:
+网站要用中小企业主能听懂的语言说明 DDU 的差异化：
 
-> DDU MEDIA helps businesses make it easier for customers to find them, trust them, and contact them by turning scattered digital marketing work into a connected customer acquisition system.
+> DDU MEDIA 帮助企业让客户更容易找到你、信任你、联系你，把零散的数字营销动作整合成一套持续获客系统。
 
-The core message is not "we do marketing tasks." The core message is:
+核心不是“我们会做很多营销任务”，而是：
 
-> We manage your digital marketing assets as one connected system, so ongoing work can accumulate into search visibility, brand trust, clearer conversion paths, and more stable customer acquisition.
+> 我们统一管理你的数字营销资产，让持续运营沉淀成搜索曝光、品牌信任、清晰的转化路径和更稳定的客户获取能力。
 
-The website should avoid over-promising customer volume, ranking outcomes, or guaranteed growth.
+网站必须避免承诺具体客户数量、排名结果、广告回报或固定增长周期。
 
-## 2. Business Goal
+## 2. 网站目标
 
-The site has four jobs:
+第一版官网承担四个任务：
 
-1. Explain what DDU MEDIA does in customer language.
-2. Differentiate DDU from ordinary task-based marketing services.
-3. Convert high-intent visitors into preliminary assessment leads.
-4. Educate DIY-minded visitors through resources, guides, and insights until they understand the cost and complexity of doing marketing properly.
+1. 用客户语言讲清楚 DDU MEDIA 是做什么的。
+2. 明确区分 DDU 和普通零散营销服务。
+3. 把高意向访客转化为“数字营销评估”线索。
+4. 通过 Resources 和 Blog 教育有 DIY 想法的客户，让他们理解持续营销的复杂度、成本和外包价值。
 
-## 3. Target Audience
+## 3. 目标客户
 
-Primary audience:
+主要面向：
 
-- Local small and midsize business owners.
-- Businesses that need customer acquisition but do not have an internal digital marketing team.
-- Owners who have tried scattered marketing work but do not feel a stable effect.
-- DIY-minded owners who want to understand the system before outsourcing.
+- 本地中小企业主。
+- 有获客需求，但没有内部数字营销团队的企业。
+- 做过一些零散推广，但感觉客户来源不稳定的企业。
+- 想先自己理解、自己尝试，再判断是否外包的企业主。
 
-Initial language direction:
+语言策略：
 
-- Write Chinese copy first because it is easier to express the sales logic clearly.
-- Translate to English after the Chinese message is stable.
+- 中文文案先定稿，因为中文更容易准确表达销售逻辑和客户痛点。
+- 英文版在中文文案稳定后再翻译，不反过来用英文带中文。
 
-## 4. First-Version Site Scope
+## 4. 第一版网站范围
 
-First version pages:
+第一版页面：
 
-- Home
+- 首页
 - Resources
 - Blog / DDU Insights
 
-Not required as separate first-version pages:
+第一版暂不单独做：
 
 - About
 - Services
 - Case Studies
 - Contact
 
-These can be included as homepage sections first and split into separate pages later when content volume justifies it.
+这些内容先放在首页区块里。等内容变多、SEO 需求变明确后，再拆成独立页面。
 
-## 5. CTA Hierarchy
+## 5. CTA 层级
 
-CTA priority:
+CTA 优先级：
 
-1. Primary CTA: `数字营销评估`
-2. Secondary CTA: `获取自检清单`
-3. Light contact CTA: WeChat QR code, email, and Chatwoot
-4. Nurture CTA: `订阅 DDU Insights`
+1. 主 CTA：`数字营销评估`
+2. 次 CTA：`获取自检清单`
+3. 轻联系入口：微信二维码、邮箱、Chatwoot
+4. 长期培育入口：`订阅 DDU Insights`
 
-CTA rules:
+CTA 规则：
 
-- The navigation must include a visible CTA.
-- The hero should keep only one main button: `数字营销评估`.
-- Subscription must stay lightweight and should not appear in the hero.
-- Chatwoot should stay as a bottom-right persistent widget and must not proactively pop up.
+- 导航栏必须有清晰 CTA。
+- Hero 只保留一个主按钮：`数字营销评估`。
+- 订阅是轻入口，不进 Hero，不做弹窗，不抢主线。
+- Chatwoot 常驻右下角，不主动弹出。
 
-## 6. Navigation
+## 6. 导航栏
 
-Desktop navigation:
+桌面端：
 
 ```text
 DDU MEDIA
 首页 | Resources | Blog | 数字营销评估
 ```
 
-Mobile navigation:
+移动端：
 
-- Same links.
-- The primary CTA should remain visible in the opened mobile menu.
+- 保留相同链接。
+- 菜单打开后，`数字营销评估` 按钮仍然可见。
 
-Chatwoot:
+Chatwoot：
 
-- Bottom-right persistent widget.
-- Label: `有问题？先留言`
-- No proactive pop-up.
+- 右下角常驻。
+- 标签：`有问题？先留言`
+- 不主动弹出。
 
-## 7. Homepage Structure And Copy
+## 7. 首页结构与中文文案
 
 ### 7.1 Hero
 
-Purpose:
+目的：
 
-- Immediately explain what DDU does.
-- Make the website feel practical and customer-oriented.
-- Use one static image, not animation.
+- 让访客第一眼知道 DDU 是做什么的。
+- 让网站显得实用、可信、面向客户结果。
+- Hero 使用静态图，不做动效。
 
-Headline:
+标题：
 
 ```text
 让客户更容易找到你、信任你、联系你
 ```
 
-Subheadline:
+副标题：
 
 ```text
 DDU MEDIA 帮助中小企业统一管理网站、搜索、评价、内容、广告和数据，把零散的线上推广转化为持续获客。
 ```
 
-Primary CTA:
+主按钮：
 
 ```text
 数字营销评估
 ```
 
-Static visual direction:
+Hero 静态图方向：
 
-- Show scattered digital assets becoming one connected system.
-- Center concept: `持续获客系统`
-- Surrounding modules: website, Google, reviews, content, social, ads, data.
-- Output labels: more visibility, more trust, more qualified inquiries.
+- 表现“分散的数字资产”被整合成一个系统。
+- 中心概念：`持续获客系统`
+- 周边模块：网站、Google、评价、内容、社媒、广告、数据。
+- 输出标签：更多曝光、更多信任、更多有效咨询。
 
-Static image support copy:
+静态图说明文案：
 
 ```text
 你的所有数字资产散落各处，它们本应组成整体，为你的业务带来更多曝光、更多信任和更多有效咨询。
 ```
 
-### 7.2 Six-Month Animated Growth Section
+### 7.2 6个月滚动动画区
 
-Purpose:
+目的：
 
-- Turn the "asset accumulation" concept into a visual experience.
-- Use scroll-driven animation to show how connected marketing assets develop over time.
-- Keep the time horizon at 6 months so it feels realistic and not too long for business owners.
+- 把“资产沉淀”这个概念变成直观画面。
+- 通过滚动让月份推进，展示数字营销系统逐步联动。
+- 时间周期从 12 个月改为 6 个月，让客户觉得更近、更现实。
 
-Section title:
+标题：
 
 ```text
 6个月，你的数字营销系统开始持续获客
 ```
 
-Subtitle:
+副标题：
 
 ```text
 持续运营不是每个月多做几个零散动作，而是让网站、搜索、评价、内容、广告和数据慢慢联动起来，为你的业务持续积累线上资产。
 ```
 
-Timeline copy:
+阶段文案：
 
-- Month 1: `诊断现状，找出获客断点`
-- Month 2: `统一网站、Google、社媒和基础信息`
-- Month 3-4: `内容、评价和搜索开始持续积累`
-- Month 4-5: `广告、内容、网站和数据开始联动`
-- Month 6: `从临时推广，逐步形成持续获客系统`
+- Month 1：`诊断现状，找出获客断点`
+- Month 2：`统一网站、Google、社媒和基础信息`
+- Month 3-4：`内容、评价和搜索开始持续积累`
+- Month 4-5：`广告、内容、网站和数据开始联动`
+- Month 6：`从临时推广，逐步形成持续获客系统`
 
-Visual concept:
+动画表现：
 
-- As the user scrolls, the month advances.
-- Different modules come online and light up.
-- A central symbolic object gradually fills or lights up.
-- Candidate visual metaphors:
-  - A flower blooming.
-  - A battery filling.
-  - A growth engine becoming active.
-  - A hub that gradually attracts customer inquiries, contacts, and store visits.
-- The final state should show one connected center that continuously attracts potential customers.
+- 用户向下滚动时，月份从 Month 1 推进到 Month 6。
+- 网站、Google、评价、内容、社媒、广告、数据等模块逐步上线并点亮。
+- 中心图形逐渐被填满或点亮，表示系统形成。
+- 可选视觉隐喻：
+  - 花朵逐渐开放。
+  - 电池逐渐充满。
+  - 增长引擎逐步启动。
+  - 中心枢纽逐渐吸引咨询、联系、到店。
+- 最终画面要表达：各模块不是分散动作，而是在共同吸引客户。
 
-Compliance / expectation note:
+边界说明：
 
 ```text
 这是资产建设过程示意，不是结果承诺。实际效果取决于行业、竞争、现有基础和执行周期。
 ```
 
-CTA:
+按钮：
 
 ```text
 看看你的线上资产现在在哪个阶段
 ```
 
-### 7.3 Pain Section
+### 7.3 痛点区
 
-Section title:
+标题：
 
 ```text
 明明推广了，感觉没效果？
 ```
 
-Body:
+正文：
 
 ```text
 很多中小企业并不是没有做营销，而是做得太零散。网站没人维护，社媒断断续续，广告一停就没流量，Google 商家和评价没人管理，内容做了却没有沉淀到搜索和品牌信任里。
 ```
 
-Pain cards:
+痛点卡片：
 
 - `网站像名片，但没有真正帮你转化客户`
 - `社媒有更新，但没有形成清晰的内容方向`
@@ -209,21 +209,21 @@ Pain cards:
 - `Google 商家和评价影响客户决策，却长期没人维护`
 - `没有月度复盘，不知道哪些动作真的有用`
 
-CTA:
+按钮：
 
 ```text
 帮我解决
 ```
 
-### 7.4 Comparison Section
+### 7.4 对比区
 
-Section title:
+标题：
 
 ```text
 零散营销动作 vs 统一运营系统
 ```
 
-Comparison table:
+对比表：
 
 | 普通营销服务 | DDU MEDIA |
 |---|---|
@@ -233,21 +233,21 @@ Comparison table:
 | 客户自己协调不同供应商 | DDU 作为外包营销运营团队统一负责 |
 | 汇报做了什么 | 复盘哪些动作正在帮助你获得客户 |
 
-Closing copy:
+收束句：
 
 ```text
 我们不是帮你完成一堆零散任务，而是围绕获客与品牌，建立一个更清楚、更稳定、更可持续的线上获客系统。
 ```
 
-### 7.5 Methodology Section
+### 7.5 方法论区
 
-Section title:
+标题：
 
 ```text
 统一管理你的线上营销资产
 ```
 
-Steps:
+步骤：
 
 1. `诊断现状`
 
@@ -279,21 +279,21 @@ Steps:
    把推广投入沉淀成网站内容、搜索曝光、评价、品牌信任和数据资产。
    ```
 
-CTA:
+按钮：
 
 ```text
 了解 DDU 如何统一管理你的线上营销
 ```
 
-### 7.6 Services Section
+### 7.6 服务区
 
-Section title:
+标题：
 
 ```text
 我们管理的不只是渠道，更是获客的完整路径
 ```
 
-Service modules:
+服务模块：
 
 `网站与 SEO / GEO`
 
@@ -325,48 +325,48 @@ Service modules:
 定期复盘线索、流量、内容和渠道表现，帮助下一步营销更有判断。
 ```
 
-CTA:
+按钮：
 
 ```text
 数字营销评估
 ```
 
-### 7.7 Downloadable Resource Section
+### 7.7 下载资料区
 
-Section title:
+标题：
 
 ```text
 先自己检查一下，你的线上营销资产完整吗？
 ```
 
-Body:
+正文：
 
 ```text
 下载《中小企业线上营销资产自检清单》，检查你的网站、Google 商家、评价、内容、社媒、广告和数据是否真正形成了获客系统。
 ```
 
-Form fields:
+表单字段：
 
 - 邮箱
 - 公司名称，可选
 - 行业，可选
-- Optional checkbox: `订阅 DDU Insights`
+- 勾选项：`订阅 DDU Insights`
 
-CTA:
+按钮：
 
 ```text
 获取自检清单
 ```
 
-### 7.8 Case Section
+### 7.8 案例区
 
-Section title:
+标题：
 
 ```text
 我们如何把零散问题整理成可运营的系统
 ```
 
-Case card structure:
+案例卡片结构：
 
 - `背景：本地服务型企业，已有线下口碑，但线上入口分散`
 - `问题：网站信息不完整，搜索结构弱，评价和内容没有被系统管理`
@@ -374,27 +374,27 @@ Case card structure:
 - `沉淀：服务页面、FAQ 内容、Google 商家优化、月度复盘机制`
 - `变化：客户更容易理解业务，也更容易找到联系入口`
 
-Disclosure:
+说明：
 
 ```text
 案例将进行脱敏处理。我们展示的是问题、动作和资产沉淀过程，不做夸张结果承诺。
 ```
 
-CTA:
+按钮：
 
 ```text
 评估你的业务是否适合这种运营方式
 ```
 
-### 7.9 About DDU Section
+### 7.9 关于 DDU 区
 
-Section title:
+标题：
 
 ```text
 DDU MEDIA 是中小企业的外包数字营销运营团队
 ```
 
-Body:
+正文：
 
 ```text
 我们服务的不是“单次设计”或“临时推广”，而是帮助中小企业长期管理线上营销资产。对很多企业来说，自己养一个完整营销团队成本太高；但如果完全没有系统运营，网站、社媒、广告和评价又很容易分散失控。
@@ -402,52 +402,52 @@ Body:
 DDU MEDIA 帮助企业用更可控的方式可持续地运营线上获客系统。
 ```
 
-### 7.10 Blog / Insights Section
+### 7.10 Blog / Insights 区
 
-Section title:
+标题：
 
 ```text
 DDU Insights
 ```
 
-Subtitle:
+副标题：
 
 ```text
 我们持续分享中小企业线上获客、内容运营、搜索、评价管理和营销资产建设的实用观察。
 ```
 
-Article examples:
+文章示例：
 
 - `为什么广告一停，客户就少了？`
 - `小企业网站为什么有流量但没人联系？`
 - `Google 商家评价为什么比你想象中更重要？`
 
-Light subscription copy:
+轻订阅文案：
 
 ```text
 每月一封，收到 DDU MEDIA 关于线上获客和营销资产管理的实用观察。
 ```
 
-CTAs:
+按钮：
 
 - `阅读更多文章`
 - `订阅 DDU Insights`
 
-### 7.11 Final Assessment Form Section
+### 7.11 最终表单区
 
-Section title:
+标题：
 
 ```text
 想要建立一套持续获客的数字营销系统吗？
 ```
 
-Subtitle:
+副标题：
 
 ```text
 留下基本信息，我们会先诊断你的网站、Google、社媒或现有线上入口，再联系你做一次初步沟通。
 ```
 
-Form fields:
+表单字段：
 
 - 公司名称
 - 所在城市 / 行业
@@ -457,41 +457,41 @@ Form fields:
 - 目前最想解决的问题
 - 备注，可选
 
-CTA:
+按钮：
 
 ```text
 提交初步评估申请
 ```
 
-Side contact information:
+旁边信息：
 
 ```text
 也可以扫码添加微信，或通过邮件联系我们。
 Chatwoot 常驻右下角，可随时留言。
 ```
 
-## 8. Resources Page
+## 8. Resources 页面
 
-Purpose:
+页面目的：
 
-- Serve DIY-minded visitors.
-- Explain DDU's methodology with more theoretical depth than the homepage.
-- Offer practical checklists, guides, and downloadable materials.
-- Educate visitors until they understand why scattered marketing is difficult to manage alone.
+- 服务有 DIY 想法的访客。
+- 用比首页更深入的方式解释 DDU 的方法论。
+- 承载清单、指南、模板、PDF 等下载资料。
+- 教育客户理解：营销不是单点动作，而是一套需要持续管理的系统。
 
-Page title:
+标题：
 
 ```text
 中小企业线上获客与营销资产管理资料库
 ```
 
-Subtitle:
+副标题：
 
 ```text
 这里整理 DDU MEDIA 的方法论、清单、指南和实用工具。适合想先自己理解、自己尝试，或者准备外包前想看清楚问题的企业主。
 ```
 
-Core modules:
+核心模块：
 
 - `什么是线上营销资产`
 - `为什么零散推广很难持续获客`
@@ -499,33 +499,33 @@ Core modules:
 - `DIY 学习路径`
 - `下载清单与指南`
 
-Resources content direction:
+内容方向：
 
-- More systematic and educational than blog posts.
-- Can include framework pages, downloadable PDFs, templates, checklists, and learning paths.
-- Should avoid sounding like pure DIY instruction only. Each resource should help users understand the work involved and when it makes sense to outsource.
+- 比 Blog 更系统，更适合沉淀方法论。
+- 可以包含框架文章、PDF、模板、清单和学习路径。
+- 不能只写成纯教学内容。每份资料都要让客户理解工作量，并自然意识到什么时候需要外包。
 
-## 9. Blog / Insights Page
+## 9. Blog / DDU Insights 页面
 
-Purpose:
+页面目的：
 
-- Publish ongoing observations and practical articles.
-- Build organic search visibility.
-- Support long-term trust and lead nurturing.
+- 持续发布观点、案例拆解和实用文章。
+- 建立自然搜索入口。
+- 长期培养信任和潜在线索。
 
-Page title:
+标题：
 
 ```text
 DDU Insights
 ```
 
-Subtitle:
+副标题：
 
 ```text
 关于中小企业获客、品牌信任、搜索、内容、广告和 AI 辅助营销运营的持续观察。
 ```
 
-Categories:
+栏目：
 
 - 本地获客
 - SEO / GEO
@@ -534,121 +534,121 @@ Categories:
 - 广告与自然流量
 - AI 营销运营
 
-## 10. Forms And Lead Flow
+## 10. 表单与线索流程
 
-### 10.1 Homepage Assessment Form
+### 10.1 首页数字营销评估表单
 
-Intent:
+意图：
 
-- High-intent lead capture.
-- Trigger DDU's internal preliminary review.
+- 获取高意向线索。
+- 触发 DDU 内部初步查看。
 
-Initial flow:
+流程：
 
-1. Visitor submits basic information.
-2. DDU reviews website, Google Business Profile, social links, and visible digital assets.
-3. DDU contacts the visitor for initial conversation.
-4. If interest and fit are confirmed, DDU sends a more detailed assessment form.
-5. If the lead remains qualified, DDU schedules a meeting.
+1. 访客提交基本信息。
+2. DDU 查看对方的网站、Google 商家、社媒链接和公开数字资产。
+3. DDU 主动联系访客，进行初步沟通。
+4. 如果兴趣和匹配度都合适，再发送更详细的评估表。
+5. 如果第二层筛选仍然合格，再安排正式会议。
 
-The website should not expose an open public calendar as the main CTA.
+网站不开放公开 Calendar 作为主入口。
 
-### 10.2 Resource Download Form
+### 10.2 资料下载表单
 
-Intent:
+意图：
 
-- Low-friction lead capture.
-- Support education and nurturing.
+- 低门槛留资。
+- 支持教育和后续培育。
 
-Fields:
+字段：
 
-- Email required.
-- Company name optional.
-- Industry optional.
-- DDU Insights subscription optional.
+- 邮箱必填。
+- 公司名称可选。
+- 行业可选。
+- DDU Insights 订阅可选。
 
 ### 10.3 Chatwoot
 
-Intent:
+意图：
 
-- Lightweight communication.
-- Not a replacement for the assessment form.
+- 轻量沟通入口。
+- 不替代数字营销评估表单。
 
-Behavior:
+行为：
 
-- Persistent bottom-right widget.
-- No proactive pop-up.
-- Can collect name, company, contact information, website/social link, and current question if the visitor initiates chat.
+- 右下角常驻。
+- 不主动弹出。
+- 访客主动打开后，可收集姓名、公司、联系方式、网站/社媒链接和当前问题。
 
-## 11. Visual And Interaction Notes
+## 11. 视觉与交互说明
 
-Brand constraints from current DDU memory:
+当前 DDU 品牌约束：
 
-- Navy: `#0B1464`
-- Orange: `#FF5A1F`
-- Black: `#111111`
-- White: `#FFFFFF`
-- Chinese font: Source Han Sans / 思源黑体
-- English font: Inter
+- Navy：`#0B1464`
+- Orange：`#FF5A1F`
+- Black：`#111111`
+- White：`#FFFFFF`
+- 中文字体：思源黑体
+- 英文字体：Inter
 
-Hero:
+Hero：
 
-- Static system visual.
-- No hero animation.
+- 使用静态系统图。
+- 不做 Hero 动画。
 
-Six-month animation:
+6个月动画：
 
-- Scroll-driven.
-- Must be easy to understand without reading long copy.
-- Should show connection and asset accumulation, not guaranteed numeric growth.
-- Use progressive lighting/filling/connection behavior.
+- 滚动驱动。
+- 不依赖长文案也能看懂。
+- 表达联动和资产积累，不表达保证增长。
+- 使用逐步点亮、填充、连接等动效。
 
-Design tone:
+整体气质：
 
-- Professional.
-- Practical.
-- Clear.
-- Friendly to small business owners.
-- Avoid abstract "high-level" language when a concrete customer benefit can be used.
+- 专业。
+- 实用。
+- 清晰。
+- 对中小企业主友好。
+- 能用具体客户利益表达的地方，不用抽象高维概念。
 
-## 12. Risks And Guardrails
+## 12. 风险与边界
 
-Do not claim:
+不能承诺：
 
-- Guaranteed customer growth.
-- Guaranteed ranking improvements.
-- Guaranteed ad ROI.
-- Guaranteed timeline for measurable business outcomes.
+- 保证客户增长。
+- 保证排名提升。
+- 保证广告 ROI。
+- 保证在固定周期内产生确定业务结果。
 
-Do emphasize:
+应该强调：
 
-- Unified management.
-- Ongoing operation.
-- Better visibility, trust, and contact paths.
-- Monthly review and adjustment.
-- Long-term asset accumulation.
+- 统一管理。
+- 持续运营。
+- 更好的曝光、信任和联系路径。
+- 每月复盘和调整。
+- 长期资产沉淀。
 
-Budget:
+预算表达：
 
-- Do not make budget management the main homepage message.
-- Budget review can appear as part of monthly review and planning, but the primary message is sustainable customer acquisition.
+- 不把预算管理作为首页主线。
+- 预算复盘可以作为月度复盘的一部分，但网站主线是持续获客。
 
-## 13. Open Implementation Decisions
+## 13. 后续实现待定项
 
-These should be decided during implementation planning:
+这些在实现计划阶段决定：
 
-- Exact form backend.
-- Chatwoot installation details.
-- Whether resources are CMS-managed from the first version.
-- Whether blog is MDX, CMS-managed, or static at launch.
-- Exact visual metaphor for the six-month animation.
-- Whether the homepage assessment form submits to email, Notion, CRM, or another lead management workflow.
+- 表单后端方案。
+- Chatwoot 安装方式。
+- Resources 第一版是否接 CMS。
+- Blog 第一版使用 MDX、CMS 还是静态内容。
+- 6个月动画最终采用花朵、电池、引擎还是中心枢纽隐喻。
+- 首页数字营销评估表单提交到邮箱、Notion、CRM，还是其他线索管理流程。
 
-## 14. Spec Self-Review
+## 14. 自检结果
 
-- No placeholders remain in customer-facing copy.
-- Scope is limited to Home, Resources, and Blog for first version.
-- Chinese is the source copy; English translation is a later step.
-- The six-month animation is framed as an asset-building process, not a results guarantee.
-- CTA hierarchy is clear and avoids making subscription too prominent.
-- Chatwoot behavior is constrained to persistent, non-pop-up messaging.
+- 文档已改为中文主规格。
+- 首页、Resources、Blog 是第一版范围。
+- 中文是源文案，英文翻译后置。
+- 6个月动画被定义为资产建设过程示意，不是结果承诺。
+- CTA 层级清楚，订阅不会抢主线。
+- Chatwoot 被限制为右下角常驻，不主动弹出。
