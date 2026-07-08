@@ -12,7 +12,9 @@
 | Richmond | Same client, new clinic. Not a separate client. |
 | Appointment system | Client uses **Tracker**. |
 | Notion role | Project management, customer management, and content management. |
-| Notion operating page | `DDU MEDIA Operating System` at https://app.notion.com/p/395c4735c23681c89a16ed2dbc9fa3a2 |
+| Notion operating page | `DDU MEDIA Operating System` at https://app.notion.com/p/scotpan/DDU-MEDIA-Operating-System-395c4735c23681c89a16ed2dbc9fa3a2?source=copy_link |
+| Notion website page | `DDU MEDIA 官网建设` at https://app.notion.com/p/DDU-MEDIA-397c4735c23681198001c2541aaf6bfd |
+| Notion website leads database | `Website Leads 官网线索` under `DDU MEDIA 官网建设`; local env uses `NOTION_CRM_DATA_SOURCE_ID`. |
 | Final pricing source | `Sasamat-Dental-Pitch(yangyang).pptx` |
 | One-time build | **$3,500 CAD** |
 | Essential | **$900/month CAD** |
@@ -37,7 +39,9 @@ Created on 2026-07-06 under the DDU MEDIA Notion page.
 
 Main page:
 
-- `DDU MEDIA Operating System`: https://app.notion.com/p/395c4735c23681c89a16ed2dbc9fa3a2
+- `DDU MEDIA Operating System`: https://app.notion.com/p/scotpan/DDU-MEDIA-Operating-System-395c4735c23681c89a16ed2dbc9fa3a2?source=copy_link
+- `DDU MEDIA 官网建设`: https://app.notion.com/p/DDU-MEDIA-397c4735c23681198001c2541aaf6bfd
+- `Website Leads 官网线索`: lead-capture database under `DDU MEDIA 官网建设`.
 
 Core databases:
 

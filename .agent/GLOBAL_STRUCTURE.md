@@ -81,7 +81,9 @@ Purpose: project management, customer management, and content management.
 
 Current main page:
 
-- `DDU MEDIA Operating System`: https://app.notion.com/p/395c4735c23681c89a16ed2dbc9fa3a2
+- `DDU MEDIA Operating System`: https://app.notion.com/p/scotpan/DDU-MEDIA-Operating-System-395c4735c23681c89a16ed2dbc9fa3a2?source=copy_link
+- `DDU MEDIA 官网建设`: https://app.notion.com/p/DDU-MEDIA-397c4735c23681198001c2541aaf6bfd
+- `Website Leads 官网线索`: DDU website form submissions, resource downloads, and lightweight newsletter signups.
 
 Recommended databases:
 
@@ -97,6 +99,7 @@ Recommended databases:
 | Research / Evidence | Sources, screenshots, claim support |
 | SOP Library | Reusable DDU process documents |
 | Meetings / Decisions | Client decisions and internal decisions |
+| Website Leads | DDU website lead capture and resource/download intent |
 
 Minimum relations:
 
