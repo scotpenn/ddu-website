@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { motion, type Variants } from 'framer-motion';
 import { CheckCircle2, MessageCircle, ArrowRight } from 'lucide-react';
+import dduLogo from '@/assets/ddu-logo.png';
 
 const fadeUp: Variants = {
   hidden: { opacity: 0, y: 30 },
@@ -91,8 +92,8 @@ export default function Home() {
       {/* 1. Header */}
       <header className="sticky top-0 z-50 w-full bg-white/90 backdrop-blur-md border-b border-border/50">
         <div className="container mx-auto px-6 md:px-12 max-w-6xl h-20 flex items-center justify-between">
-          <div className="font-bold text-xl tracking-tight text-primary">
-            DDU MEDIA
+          <div>
+            <img src={dduLogo} alt="DDU MEDIA" className="h-14 w-auto" />
           </div>
           <nav className="hidden md:flex items-center gap-8 text-sm font-medium text-foreground/80">
             <a href="#" className="hover:text-primary transition-colors">首页</a>
@@ -545,7 +546,7 @@ export default function Home() {
         <div className="container mx-auto px-6 md:px-12 max-w-6xl">
           <div className="flex flex-col md:flex-row justify-between items-center gap-6 md:gap-0">
             <div className="flex flex-col md:flex-row items-center md:items-start gap-4 text-center md:text-left">
-              <div className="font-bold text-xl tracking-tight">DDU MEDIA</div>
+              <img src={dduLogo} alt="DDU MEDIA" className="h-12 w-auto brightness-0 invert" />
               <div className="hidden md:block w-[1px] h-6 bg-white/20 mx-2"></div>
               <div className="text-blue-200 text-sm">帮助中小企业把零散推广变成持续获客系统</div>
             </div>
