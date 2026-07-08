@@ -24,6 +24,7 @@ build/
 output/
 .next/
 .vite/
+.vercel/
 *.tsbuildinfo
 
 # Logs and temporary output
