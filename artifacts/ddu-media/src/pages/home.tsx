@@ -91,9 +91,9 @@ export default function Home() {
       
       {/* 1. Header */}
       <header className="sticky top-0 z-50 w-full bg-white/90 backdrop-blur-md border-b border-border/50">
-        <div className="container mx-auto px-6 md:px-12 max-w-6xl h-20 flex items-center justify-between">
+        <div className="container mx-auto px-6 md:px-12 max-w-6xl h-28 flex items-center justify-between">
           <div>
-            <img src={dduLogo} alt="DDU MEDIA" className="h-14 w-auto" />
+            <img src={dduLogo} alt="DDU MEDIA" className="h-28 w-auto" />
           </div>
           <nav className="hidden md:flex items-center gap-8 text-sm font-medium text-foreground/80">
             <a href="#" className="hover:text-primary transition-colors">首页</a>
