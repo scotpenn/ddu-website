@@ -196,9 +196,10 @@ export default function Home() {
               <motion.div 
                 key={i}
                 initial={{ opacity: 0, x: 20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.1, duration: 0.6 }}
-                className="pl-6 md:pl-8 border-l-2 border-primary/20 hover:border-primary transition-colors py-2"
+                whileHover={{ x: 8, scale: 1.02 }}
+                className="group pl-6 md:pl-8 py-4 border-l-2 border-primary/20 hover:border-accent rounded-r-xl hover:bg-primary/[0.03] transition-colors duration-300 cursor-default"
               >
-                <p className="text-lg md:text-xl text-foreground font-medium leading-relaxed">{point}</p>
+                <p className="text-lg md:text-xl text-foreground font-medium leading-relaxed transition-colors duration-300 group-hover:text-primary">{point}</p>
               </motion.div>
             ))}
           </div>
