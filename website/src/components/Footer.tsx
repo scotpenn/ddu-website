@@ -11,8 +11,8 @@ export function Footer() {
             <p>帮助中小企业把零散推广变成持续获客系统。</p>
           </div>
           <nav className="footer-links" aria-label="页脚导航">
-            <Link href="/resources">Resources</Link>
-            <Link href="/blog">Blog</Link>
+            <Link href="/resources">资料库</Link>
+            <Link href="/blog">文章</Link>
             <Link href="/privacy">隐私政策</Link>
             <Link href="/terms">使用条款</Link>
           </nav>

@@ -1,7 +1,7 @@
 export const navItems = [
   { label: "首页", href: "/" },
-  { label: "Resources", href: "/resources" },
-  { label: "Blog", href: "/blog" }
+  { label: "资料库", href: "/resources" },
+  { label: "文章", href: "/blog" }
 ];
 
 export const growthStages = [

@@ -8,7 +8,7 @@ export function Header() {
     <header className="site-header">
       <div className="container nav-shell">
         <Link className="brand-link" href="/" aria-label="DDU MEDIA 首页">
-          <Image src="/ddu-logo.png" alt="" width={112} height={112} priority />
+          <Image src="/ddu-logo.png" alt="" width={56} height={56} priority />
           <span>DDU MEDIA</span>
         </Link>
 
