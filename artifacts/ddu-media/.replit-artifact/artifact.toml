@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "DDU MEDIA"
+version = "1.0.0"
+id = "artifacts/ddu-media"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 24464
+
+[services.development]
+run = "pnpm --filter @workspace/ddu-media run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/ddu-media", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/ddu-media/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "24464"
+BASE_PATH = "/"
