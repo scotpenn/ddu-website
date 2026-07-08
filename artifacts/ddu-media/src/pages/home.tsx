@@ -116,7 +116,7 @@ export default function Home() {
             className="max-w-xl"
           >
             <motion.h1 variants={fadeUp} className="text-4xl md:text-5xl lg:text-6xl font-bold text-primary leading-[1.2] mb-6">
-              让客户更容易找到你、<br className="hidden md:block" />信任你、联系你
+              让客户更容易找到你、信任你、联系你
             </motion.h1>
             <motion.p variants={fadeUp} className="text-lg text-muted-foreground leading-relaxed mb-10">
               DDU MEDIA 帮助中小企业统一管理网站、搜索、评价、内容、广告和数据，把零散的线上推广转化为持续获客。
