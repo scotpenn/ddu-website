@@ -1,0 +1,1496 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DDU MEDIA 首页视觉稿 v1</title>
+  <style>
+    :root {
+      --navy: #0b1464;
+      --ink: #111827;
+      --muted: #5f6678;
+      --line: #d9deea;
+      --paper: #ffffff;
+      --soft: #f5f7fb;
+      --mist: #eef3ff;
+      --orange: #ff5a1f;
+      --orange-dark: #dd4211;
+      --green: #1f9d66;
+      --blue: #276ef1;
+      --shadow: 0 24px 70px rgba(11, 20, 100, 0.12);
+      --radius: 8px;
+      --max: 1180px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--soft);
+      font-family: "Noto Sans SC", "Source Han Sans SC", "Microsoft YaHei", "PingFang SC", Inter, Arial, sans-serif;
+      line-height: 1.6;
+      letter-spacing: 0;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .site {
+      min-height: 100vh;
+      background: var(--paper);
+    }
+
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      border-bottom: 1px solid rgba(217, 222, 234, 0.78);
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(18px);
+    }
+
+    .nav-inner {
+      width: min(var(--max), calc(100% - 40px));
+      height: 72px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      min-width: 174px;
+      color: var(--navy);
+      font-weight: 800;
+      letter-spacing: 0;
+    }
+
+    .brand img {
+      width: 34px;
+      height: 34px;
+      border-radius: 7px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      color: #2f3648;
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 18px;
+      border: 1px solid transparent;
+      border-radius: 6px;
+      font-weight: 760;
+      font-size: 15px;
+      white-space: nowrap;
+      transition: transform 160ms ease, background 160ms ease, border-color 160ms ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      color: #fff;
+      background: var(--orange);
+      box-shadow: 0 14px 30px rgba(255, 90, 31, 0.24);
+    }
+
+    .btn-primary:hover {
+      background: var(--orange-dark);
+    }
+
+    .btn-secondary {
+      color: var(--navy);
+      background: #fff;
+      border-color: var(--line);
+    }
+
+    .section {
+      width: min(var(--max), calc(100% - 40px));
+      margin: 0 auto;
+      padding: 86px 0;
+    }
+
+    .section.tight {
+      padding-top: 54px;
+      padding-bottom: 54px;
+    }
+
+    .section-kicker {
+      margin: 0 0 12px;
+      color: var(--orange);
+      font-size: 13px;
+      font-weight: 820;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin-top: 0;
+    }
+
+    h1 {
+      margin-bottom: 22px;
+      color: var(--navy);
+      font-size: clamp(42px, 7vw, 76px);
+      line-height: 1.04;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      margin-bottom: 18px;
+      color: var(--navy);
+      font-size: clamp(30px, 4vw, 48px);
+      line-height: 1.12;
+      letter-spacing: 0;
+    }
+
+    h3 {
+      margin-bottom: 10px;
+      color: #142052;
+      font-size: 19px;
+      line-height: 1.3;
+      letter-spacing: 0;
+    }
+
+    .lead {
+      max-width: 730px;
+      color: #3d4558;
+      font-size: 19px;
+      line-height: 1.72;
+    }
+
+    .muted {
+      color: var(--muted);
+    }
+
+    .hero {
+      width: min(var(--max), calc(100% - 40px));
+      min-height: calc(100vh - 72px);
+      margin: 0 auto;
+      padding: 84px 0 54px;
+      display: grid;
+      grid-template-columns: minmax(0, 0.92fr) minmax(430px, 1fr);
+      align-items: center;
+      gap: 58px;
+    }
+
+    .hero-copy {
+      min-width: 0;
+    }
+
+    .hero-actions {
+      margin-top: 30px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .hero-note {
+      max-width: 500px;
+      margin: 28px 0 0;
+      padding-left: 18px;
+      border-left: 3px solid var(--orange);
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.8;
+    }
+
+    .system-visual {
+      position: relative;
+      min-height: 600px;
+      padding: 28px;
+      border: 1px solid rgba(217, 222, 234, 0.86);
+      border-radius: var(--radius);
+      background:
+        linear-gradient(180deg, #ffffff 0%, #f7f9ff 100%);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .visual-bar {
+      height: 42px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 14px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      background: #fff;
+      color: var(--navy);
+      font-size: 13px;
+      font-weight: 760;
+    }
+
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--green);
+    }
+
+    .status::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--green);
+    }
+
+    .hub-map {
+      position: relative;
+      height: 455px;
+      margin-top: 26px;
+      border: 1px solid #e4e8f2;
+      border-radius: var(--radius);
+      background: #fbfcff;
+    }
+
+    .hub-line {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 1px;
+      height: 340px;
+      background: #cdd5e7;
+      transform-origin: top center;
+    }
+
+    .line-1 { transform: translate(-50%, -50%) rotate(0deg); }
+    .line-2 { transform: translate(-50%, -50%) rotate(51deg); }
+    .line-3 { transform: translate(-50%, -50%) rotate(102deg); }
+    .line-4 { transform: translate(-50%, -50%) rotate(153deg); }
+    .line-5 { transform: translate(-50%, -50%) rotate(204deg); }
+    .line-6 { transform: translate(-50%, -50%) rotate(255deg); }
+    .line-7 { transform: translate(-50%, -50%) rotate(306deg); }
+
+    .hub {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 174px;
+      height: 174px;
+      padding: 24px;
+      display: grid;
+      place-items: center;
+      border: 8px solid #dfe7ff;
+      border-radius: 999px;
+      background: var(--navy);
+      color: #fff;
+      text-align: center;
+      font-size: 22px;
+      font-weight: 860;
+      line-height: 1.25;
+      transform: translate(-50%, -50%);
+      box-shadow: 0 22px 55px rgba(11, 20, 100, 0.28);
+    }
+
+    .node {
+      position: absolute;
+      width: 112px;
+      min-height: 56px;
+      display: grid;
+      place-items: center;
+      border: 1px solid #d5dbea;
+      border-radius: 8px;
+      background: #fff;
+      color: #1f2a44;
+      font-size: 14px;
+      font-weight: 760;
+      box-shadow: 0 13px 34px rgba(11, 20, 100, 0.08);
+    }
+
+    .node.on {
+      border-color: rgba(255, 90, 31, 0.46);
+      color: var(--navy);
+      background: #fff7f2;
+    }
+
+    .node.website { left: 40px; top: 56px; }
+    .node.google { right: 46px; top: 56px; }
+    .node.review { right: 30px; top: 196px; }
+    .node.content { right: 84px; bottom: 54px; }
+    .node.social { left: 85px; bottom: 54px; }
+    .node.ads { left: 28px; top: 196px; }
+    .node.data { left: 50%; bottom: 20px; transform: translateX(-50%); }
+
+    .hero-results {
+      margin-top: 18px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .metric {
+      padding: 14px 12px;
+      border: 1px solid #e4e8f2;
+      border-radius: 6px;
+      background: #fff;
+    }
+
+    .metric strong {
+      display: block;
+      color: var(--navy);
+      font-size: 19px;
+      line-height: 1.2;
+    }
+
+    .metric span {
+      display: block;
+      margin-top: 3px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .growth-stage {
+      border-top: 1px solid #eef1f7;
+      border-bottom: 1px solid #eef1f7;
+      background: #fbfcff;
+    }
+
+    .growth {
+      width: min(var(--max), calc(100% - 40px));
+      margin: 0 auto;
+      padding: 82px 0;
+      display: grid;
+      grid-template-columns: minmax(320px, 0.72fr) minmax(0, 1fr);
+      gap: 44px;
+      align-items: start;
+    }
+
+    .growth-copy {
+      position: sticky;
+      top: 104px;
+    }
+
+    .month-list {
+      display: grid;
+      gap: 12px;
+      margin-top: 30px;
+    }
+
+    .month-item {
+      display: grid;
+      grid-template-columns: 82px 1fr;
+      align-items: center;
+      gap: 14px;
+      padding: 14px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .month-item strong {
+      color: var(--navy);
+      font-size: 13px;
+      text-transform: uppercase;
+    }
+
+    .month-item.active {
+      border-color: rgba(255, 90, 31, 0.45);
+      background: #fff7f2;
+      color: #26304b;
+    }
+
+    .growth-board {
+      min-height: 760px;
+      border: 1px solid rgba(217, 222, 234, 0.9);
+      border-radius: var(--radius);
+      background: #fff;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .growth-board-header {
+      padding: 18px 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #edf0f6;
+      color: var(--navy);
+      font-weight: 820;
+    }
+
+    .progress-track {
+      width: 170px;
+      height: 10px;
+      border-radius: 999px;
+      background: #e7ecf8;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      width: 100%;
+      height: 100%;
+      border-radius: 999px;
+      background: var(--orange);
+      transform-origin: left center;
+      animation: fillup 8s ease-in-out infinite;
+    }
+
+    @keyframes fillup {
+      0%, 8% { transform: scaleX(0.17); }
+      22% { transform: scaleX(0.32); }
+      42% { transform: scaleX(0.55); }
+      62% { transform: scaleX(0.72); }
+      84%, 100% { transform: scaleX(1); }
+    }
+
+    .growth-canvas {
+      padding: 28px;
+      display: grid;
+      gap: 22px;
+    }
+
+    .system-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .system-cell {
+      min-height: 116px;
+      padding: 16px;
+      border: 1px solid #dfe5f0;
+      border-radius: 8px;
+      background: #fbfcff;
+      color: var(--muted);
+    }
+
+    .system-cell strong {
+      display: block;
+      color: var(--navy);
+      font-size: 16px;
+    }
+
+    .system-cell small {
+      display: block;
+      margin-top: 8px;
+      font-size: 12px;
+      line-height: 1.55;
+    }
+
+    .system-cell.live {
+      background: #fff7f2;
+      border-color: rgba(255, 90, 31, 0.45);
+    }
+
+    .magnet {
+      margin-top: 4px;
+      padding: 26px;
+      border: 1px solid #dfe5f0;
+      border-radius: 8px;
+      background: #f9fbff;
+    }
+
+    .magnet-core {
+      position: relative;
+      min-height: 288px;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+    }
+
+    .ring {
+      position: absolute;
+      border: 1px solid #d5dcea;
+      border-radius: 999px;
+      animation: breathe 7s ease-in-out infinite;
+    }
+
+    .ring.one { width: 132px; height: 132px; }
+    .ring.two { width: 220px; height: 220px; animation-delay: 600ms; }
+    .ring.three { width: 304px; height: 304px; animation-delay: 1100ms; }
+
+    @keyframes breathe {
+      0%, 100% { opacity: 0.5; transform: scale(0.96); }
+      50% { opacity: 1; transform: scale(1.02); }
+    }
+
+    .core {
+      position: relative;
+      z-index: 2;
+      width: 132px;
+      height: 132px;
+      display: grid;
+      place-items: center;
+      border-radius: 999px;
+      background: var(--navy);
+      color: #fff;
+      text-align: center;
+      font-size: 18px;
+      font-weight: 860;
+      line-height: 1.25;
+      box-shadow: 0 20px 50px rgba(11, 20, 100, 0.24);
+    }
+
+    .lead-chip {
+      position: absolute;
+      z-index: 3;
+      padding: 8px 11px;
+      border: 1px solid #dfe5f0;
+      border-radius: 999px;
+      background: #fff;
+      color: #2f3648;
+      font-size: 12px;
+      font-weight: 720;
+      box-shadow: 0 12px 28px rgba(11, 20, 100, 0.12);
+    }
+
+    .lead-chip.a { left: 34px; top: 42px; }
+    .lead-chip.b { right: 42px; top: 58px; }
+    .lead-chip.c { left: 74px; bottom: 46px; }
+    .lead-chip.d { right: 72px; bottom: 36px; }
+
+    .disclaimer {
+      margin: 0;
+      padding: 15px 18px;
+      border-top: 1px solid #edf0f6;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    .band {
+      background: #fff;
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 28px;
+      margin-bottom: 34px;
+    }
+
+    .section-head p {
+      max-width: 600px;
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 12px;
+    }
+
+    .pain-card,
+    .service-card,
+    .case-card,
+    .article-card,
+    .faq-card {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+    }
+
+    .pain-card {
+      min-height: 148px;
+      padding: 18px;
+      color: #25304a;
+      font-size: 15px;
+      font-weight: 720;
+    }
+
+    .pain-card span {
+      display: block;
+      width: 32px;
+      height: 4px;
+      margin-bottom: 18px;
+      border-radius: 999px;
+      background: var(--orange);
+    }
+
+    .comparison {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: #fff;
+      box-shadow: 0 16px 52px rgba(11, 20, 100, 0.08);
+    }
+
+    .compare-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .compare-row:last-child {
+      border-bottom: 0;
+    }
+
+    .compare-cell {
+      padding: 22px 24px;
+      color: #394157;
+      font-size: 16px;
+    }
+
+    .compare-cell:first-child {
+      border-right: 1px solid var(--line);
+      background: #fafbfe;
+    }
+
+    .compare-head .compare-cell {
+      color: #fff;
+      background: var(--navy);
+      font-weight: 820;
+    }
+
+    .compare-head .compare-cell:first-child {
+      border-right-color: rgba(255, 255, 255, 0.18);
+      background: #28305c;
+    }
+
+    .compare-cell.ddu {
+      color: var(--navy);
+      font-weight: 760;
+      background: #fff7f2;
+    }
+
+    .method {
+      display: grid;
+      grid-template-columns: 0.62fr 1fr;
+      gap: 44px;
+      align-items: start;
+    }
+
+    .steps {
+      display: grid;
+      gap: 12px;
+    }
+
+    .step {
+      display: grid;
+      grid-template-columns: 44px 1fr;
+      gap: 16px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+    }
+
+    .step-num {
+      width: 44px;
+      height: 44px;
+      display: grid;
+      place-items: center;
+      border-radius: 999px;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 820;
+    }
+
+    .step p {
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 14px;
+    }
+
+    .service-card {
+      min-height: 212px;
+      padding: 20px;
+    }
+
+    .service-card p {
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.72;
+    }
+
+    .resource-blog {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .resource-panel,
+    .blog-panel {
+      min-height: 430px;
+      padding: 32px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+    }
+
+    .resource-panel {
+      background: var(--navy);
+      color: #fff;
+    }
+
+    .resource-panel h2,
+    .resource-panel h3,
+    .resource-panel p {
+      color: #fff;
+    }
+
+    .resource-panel .btn-secondary {
+      color: var(--navy);
+    }
+
+    .checklist {
+      display: grid;
+      gap: 9px;
+      margin: 24px 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .checklist li {
+      padding-left: 20px;
+      position: relative;
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 15px;
+    }
+
+    .checklist li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 10px;
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--orange);
+    }
+
+    .articles {
+      display: grid;
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .article-card {
+      padding: 18px;
+    }
+
+    .article-card p {
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .case-card {
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 0.55fr 1fr;
+      gap: 26px;
+      background: #fff;
+    }
+
+    .case-list {
+      display: grid;
+      gap: 12px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .case-list li {
+      padding: 14px 16px;
+      border: 1px solid #e5e9f2;
+      border-radius: 8px;
+      color: #364055;
+      font-size: 14px;
+      background: #fbfcff;
+    }
+
+    .about {
+      display: grid;
+      grid-template-columns: 0.74fr 1fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .about-proof {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .proof {
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+    }
+
+    .proof strong {
+      display: block;
+      color: var(--navy);
+      font-size: 28px;
+      line-height: 1.1;
+    }
+
+    .proof span {
+      display: block;
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .contact {
+      display: grid;
+      grid-template-columns: 0.9fr 1fr;
+      gap: 40px;
+      align-items: start;
+      padding: 42px;
+      border-radius: 8px;
+      background: var(--navy);
+      color: #fff;
+    }
+
+    .contact h2,
+    .contact p {
+      color: #fff;
+    }
+
+    .form {
+      display: grid;
+      gap: 12px;
+      padding: 20px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .field {
+      min-height: 48px;
+      padding: 12px 14px;
+      border: 1px solid rgba(255, 255, 255, 0.23);
+      border-radius: 6px;
+      color: rgba(255, 255, 255, 0.74);
+      background: rgba(255, 255, 255, 0.08);
+      font-size: 14px;
+    }
+
+    .field.large {
+      min-height: 104px;
+      grid-column: 1 / -1;
+    }
+
+    .qr {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-top: 22px;
+      color: rgba(255, 255, 255, 0.8);
+      font-size: 14px;
+    }
+
+    .qr-box {
+      width: 86px;
+      height: 86px;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 6px;
+      background: #fff;
+      color: var(--navy);
+      font-weight: 840;
+    }
+
+    .faq-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .faq-card {
+      padding: 20px;
+    }
+
+    .faq-card p {
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .footer {
+      background: #080d34;
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    .footer-inner {
+      width: min(var(--max), calc(100% - 40px));
+      min-height: 190px;
+      margin: 0 auto;
+      padding: 44px 0;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .footer strong {
+      color: #fff;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: 14px;
+    }
+
+    .chatwoot {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 30;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 48px;
+      padding: 0 16px;
+      border: 1px solid rgba(11, 20, 100, 0.16);
+      border-radius: 999px;
+      background: #fff;
+      color: var(--navy);
+      font-size: 14px;
+      font-weight: 780;
+      box-shadow: 0 18px 42px rgba(11, 20, 100, 0.18);
+    }
+
+    .chat-dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 999px;
+      background: var(--green);
+    }
+
+    @media (max-width: 1080px) {
+      .hero,
+      .growth,
+      .method,
+      .about,
+      .contact,
+      .case-card {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 56px;
+      }
+
+      .system-visual {
+        min-height: auto;
+      }
+
+      .growth-copy {
+        position: static;
+      }
+
+      .cards,
+      .services {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .resource-blog,
+      .faq-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .nav-inner {
+        width: min(100% - 28px, var(--max));
+        height: auto;
+        min-height: 72px;
+        padding: 12px 0;
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .nav-links {
+        width: 100%;
+        gap: 14px;
+        flex-wrap: wrap;
+      }
+
+      .hero,
+      .section,
+      .growth,
+      .footer-inner {
+        width: min(100% - 28px, var(--max));
+      }
+
+      .hero {
+        grid-template-columns: 1fr;
+        min-height: auto;
+        padding-top: 38px;
+      }
+
+      h1 {
+        font-size: 44px;
+      }
+
+      .lead {
+        font-size: 17px;
+      }
+
+      .section {
+        padding: 62px 0;
+      }
+
+      .section-head {
+        display: block;
+      }
+
+      .system-visual {
+        padding: 16px;
+      }
+
+      .hub-map {
+        height: 560px;
+      }
+
+      .node.website,
+      .node.google,
+      .node.review,
+      .node.content,
+      .node.social,
+      .node.ads,
+      .node.data {
+        left: auto;
+        right: auto;
+        top: auto;
+        bottom: auto;
+        transform: none;
+        position: relative;
+        margin: 8px auto;
+      }
+
+      .hub-line {
+        display: none;
+      }
+
+      .hub {
+        position: relative;
+        left: auto;
+        top: auto;
+        margin: 18px auto;
+        transform: none;
+      }
+
+      .system-grid,
+      .cards,
+      .services,
+      .about-proof,
+      .form-row,
+      .compare-row {
+        grid-template-columns: 1fr;
+      }
+
+      .compare-cell:first-child {
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .contact {
+        padding: 24px;
+      }
+
+      .footer-inner {
+        grid-template-columns: 1fr;
+      }
+
+      .chatwoot {
+        right: 14px;
+        bottom: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="site">
+    <nav class="nav" aria-label="主导航">
+      <div class="nav-inner">
+        <a class="brand" href="#">
+          <img src="../../marketing/DDU-LOGO.png" alt="DDU MEDIA logo">
+          <span>DDU MEDIA</span>
+        </a>
+        <div class="nav-links">
+          <a href="#home">首页</a>
+          <a href="#resources">Resources</a>
+          <a href="#blog">Blog</a>
+          <a class="btn btn-primary" href="#assessment">数字营销评估</a>
+        </div>
+      </div>
+    </nav>
+
+    <header id="home" class="hero">
+      <div class="hero-copy">
+        <p class="section-kicker">Digital Marketing Operations</p>
+        <h1>让客户更容易找到你、信任你、联系你</h1>
+        <p class="lead">DDU MEDIA 帮助中小企业统一管理网站、搜索、评价、内容、广告和数据，把零散的线上推广转化为持续获客。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#assessment">数字营销评估</a>
+        </div>
+        <p class="hero-note">你的所有数字资产散落各处，它们本应组成整体，为你的业务带来更多曝光、更多信任和更多有效咨询。</p>
+      </div>
+
+      <div class="system-visual" aria-label="DDU MEDIA 数字营销资产系统示意图">
+        <div class="visual-bar">
+          <span>DDU MEDIA 资产运营看板</span>
+          <span class="status">系统联动中</span>
+        </div>
+        <div class="hub-map">
+          <span class="hub-line line-1"></span>
+          <span class="hub-line line-2"></span>
+          <span class="hub-line line-3"></span>
+          <span class="hub-line line-4"></span>
+          <span class="hub-line line-5"></span>
+          <span class="hub-line line-6"></span>
+          <span class="hub-line line-7"></span>
+          <div class="hub">持续获客<br>系统</div>
+          <div class="node website on">网站</div>
+          <div class="node google on">Google</div>
+          <div class="node review on">评价</div>
+          <div class="node content">内容</div>
+          <div class="node social">社媒</div>
+          <div class="node ads">广告</div>
+          <div class="node data on">数据</div>
+        </div>
+        <div class="hero-results">
+          <div class="metric"><strong>曝光</strong><span>更容易被发现</span></div>
+          <div class="metric"><strong>信任</strong><span>更容易被选择</span></div>
+          <div class="metric"><strong>咨询</strong><span>更容易被联系</span></div>
+        </div>
+      </div>
+    </header>
+
+    <section class="growth-stage">
+      <div class="growth">
+        <div class="growth-copy">
+          <p class="section-kicker">6 Month System Build</p>
+          <h2>6个月，你的数字营销系统开始持续获客</h2>
+          <p class="lead">持续运营不是每个月多做几个零散动作，而是让网站、搜索、评价、内容、广告和数据慢慢联动起来，为你的业务持续积累线上资产。</p>
+          <div class="month-list">
+            <div class="month-item active"><strong>Month 1</strong><span>诊断现状，找出获客断点</span></div>
+            <div class="month-item active"><strong>Month 2</strong><span>统一网站、Google、社媒和基础信息</span></div>
+            <div class="month-item active"><strong>Month 3-4</strong><span>内容、评价和搜索开始持续积累</span></div>
+            <div class="month-item"><strong>Month 4-5</strong><span>广告、内容、网站和数据开始联动</span></div>
+            <div class="month-item"><strong>Month 6</strong><span>从临时推广，逐步形成持续获客系统</span></div>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#assessment">看看你的线上资产现在在哪个阶段</a>
+          </div>
+        </div>
+
+        <div class="growth-board">
+          <div class="growth-board-header">
+            <span>资产累积进度</span>
+            <div class="progress-track"><div class="progress-fill"></div></div>
+          </div>
+          <div class="growth-canvas">
+            <div class="system-grid">
+              <div class="system-cell live"><strong>网站结构</strong><small>服务页面、FAQ、联系入口开始清晰。</small></div>
+              <div class="system-cell live"><strong>Google 商家</strong><small>基础信息、评价路径和本地入口被统一维护。</small></div>
+              <div class="system-cell live"><strong>内容方向</strong><small>围绕客户问题持续输出，而不是临时发帖。</small></div>
+              <div class="system-cell"><strong>评价资产</strong><small>真实反馈逐步沉淀为信任信号。</small></div>
+              <div class="system-cell"><strong>广告活动</strong><small>在适合阶段加速曝光，不做唯一获客来源。</small></div>
+              <div class="system-cell live"><strong>数据复盘</strong><small>每月判断哪些动作正在帮助客户联系你。</small></div>
+            </div>
+            <div class="magnet">
+              <div class="magnet-core">
+                <div class="ring one"></div>
+                <div class="ring two"></div>
+                <div class="ring three"></div>
+                <div class="core">获客中心<br>逐步形成</div>
+                <div class="lead-chip a">搜索曝光</div>
+                <div class="lead-chip b">客户信任</div>
+                <div class="lead-chip c">有效咨询</div>
+                <div class="lead-chip d">到店 / 预约</div>
+              </div>
+            </div>
+          </div>
+          <p class="disclaimer">这是资产建设过程示意，不是结果承诺。实际效果取决于行业、竞争、现有基础和执行周期。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="section">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Pain Points</p>
+            <h2>明明推广了，感觉没效果？</h2>
+          </div>
+          <p>很多中小企业并不是没有做营销，而是做得太零散。网站没人维护，社媒断断续续，广告一停就没流量，Google 商家和评价没人管理，内容做了却没有沉淀到搜索和品牌信任里。</p>
+        </div>
+        <div class="cards">
+          <div class="pain-card"><span></span>网站像名片，但没有真正帮你转化客户</div>
+          <div class="pain-card"><span></span>社媒有更新，但没有形成清晰的内容方向</div>
+          <div class="pain-card"><span></span>广告能带来短期曝光，但停止后效果很快下降</div>
+          <div class="pain-card"><span></span>Google 商家和评价影响客户决策，却长期没人维护</div>
+          <div class="pain-card"><span></span>没有月度复盘，不知道哪些动作真的有用</div>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-secondary" href="#assessment">帮我解决</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tight">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">Difference</p>
+          <h2>零散营销动作 vs 统一运营系统</h2>
+        </div>
+      </div>
+      <div class="comparison">
+        <div class="compare-row compare-head">
+          <div class="compare-cell">普通营销服务</div>
+          <div class="compare-cell">DDU MEDIA</div>
+        </div>
+        <div class="compare-row">
+          <div class="compare-cell">发海报、发帖子、发视频，建一个网站</div>
+          <div class="compare-cell ddu">围绕持续获客目标统一管理线上资产</div>
+        </div>
+        <div class="compare-row">
+          <div class="compare-cell">各个渠道分散各做各的</div>
+          <div class="compare-cell ddu">网站、Google、评价、社媒、内容、广告联动</div>
+        </div>
+        <div class="compare-row">
+          <div class="compare-cell">停止投放后效果快速下降</div>
+          <div class="compare-cell ddu">内容、搜索、评价和品牌信任持续沉淀</div>
+        </div>
+        <div class="compare-row">
+          <div class="compare-cell">客户自己协调不同供应商</div>
+          <div class="compare-cell ddu">DDU 作为外包营销运营团队统一负责</div>
+        </div>
+        <div class="compare-row">
+          <div class="compare-cell">汇报做了什么</div>
+          <div class="compare-cell ddu">复盘哪些动作正在帮助你获得客户</div>
+        </div>
+      </div>
+      <p class="lead" style="margin-top: 28px;">我们不是帮你完成一堆零散任务，而是围绕获客与品牌，建立一个更清楚、更稳定、更可持续的线上获客系统。</p>
+    </section>
+
+    <section class="growth-stage">
+      <div class="section">
+        <div class="method">
+          <div>
+            <p class="section-kicker">Methodology</p>
+            <h2>统一管理你的线上营销资产</h2>
+            <p class="lead">把推广投入沉淀成网站内容、搜索曝光、评价、品牌信任和数据资产，而不是每个月重新开始。</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#resources">了解 DDU 如何统一管理你的线上营销</a>
+            </div>
+          </div>
+          <div class="steps">
+            <div class="step"><div class="step-num">1</div><div><h3>诊断现状</h3><p>详细评估你的网站、Google、社媒、评价、广告和内容基础。</p></div></div>
+            <div class="step"><div class="step-num">2</div><div><h3>制定方向</h3><p>明确目标客户、核心卖点、渠道优先级和阶段目标。</p></div></div>
+            <div class="step"><div class="step-num">3</div><div><h3>统一运营</h3><p>持续管理内容、SEO、社媒、广告、评价和转化路径。</p></div></div>
+            <div class="step"><div class="step-num">4</div><div><h3>每月复盘</h3><p>判断哪些动作有效，哪些需要调整，下一步应该怎么做。</p></div></div>
+            <div class="step"><div class="step-num">5</div><div><h3>长期沉淀</h3><p>把推广投入沉淀成可继续服务业务的线上资产。</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="section">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Services</p>
+            <h2>我们管理的不只是渠道，更是获客的完整路径</h2>
+          </div>
+        </div>
+        <div class="services">
+          <div class="service-card"><h3>网站与 SEO / GEO</h3><p>让客户和搜索引擎更清楚地理解你是谁、服务什么、为什么可信。</p></div>
+          <div class="service-card"><h3>Google 商家与评价管理</h3><p>管理本地搜索入口和客户信任资产，让品牌形象更稳定。</p></div>
+          <div class="service-card"><h3>内容与社媒运营</h3><p>持续输出有方向的内容，让内容逐渐形成品牌和搜索资产。</p></div>
+          <div class="service-card"><h3>广告与活动推广</h3><p>在合适阶段用广告加速曝光，但不让广告成为唯一获客来源。</p></div>
+          <div class="service-card"><h3>数据追踪与月度复盘</h3><p>定期复盘线索、流量、内容和渠道表现，帮助下一步更有判断。</p></div>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#assessment">数字营销评估</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="resources" class="section">
+      <div class="resource-blog">
+        <div class="resource-panel">
+          <p class="section-kicker">Resources</p>
+          <h2>先自己检查一下，你的线上营销资产完整吗？</h2>
+          <p>下载《中小企业线上营销资产自检清单》，检查你的网站、Google 商家、评价、内容、社媒、广告和数据是否真正形成了获客系统。</p>
+          <ul class="checklist">
+            <li>什么是线上营销资产</li>
+            <li>为什么零散推广很难持续获客</li>
+            <li>网站、搜索、评价、内容、社媒、广告如何联动</li>
+            <li>DIY 学习路径与自检表</li>
+          </ul>
+          <a class="btn btn-secondary" href="#assessment">获取自检清单</a>
+        </div>
+        <div id="blog" class="blog-panel">
+          <p class="section-kicker">DDU Insights</p>
+          <h2>持续分享中小企业线上获客的实用观察</h2>
+          <p class="muted">每月一封，收到 DDU MEDIA 关于线上获客和营销资产管理的实用观察。</p>
+          <div class="articles">
+            <div class="article-card"><h3>为什么广告一停，客户就少了？</h3><p>广告、自然流量与长期资产的关系。</p></div>
+            <div class="article-card"><h3>小企业网站为什么有流量但没人联系？</h3><p>转化路径、信任信息和联系入口检查。</p></div>
+            <div class="article-card"><h3>Google 商家评价为什么比你想象中更重要？</h3><p>本地客户决策中的信任信号。</p></div>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-secondary" href="#">阅读更多文章</a>
+            <a class="btn btn-primary" href="#">订阅 DDU Insights</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="growth-stage">
+      <div class="section">
+        <div class="case-card">
+          <div>
+            <p class="section-kicker">Case Preview</p>
+            <h2>我们如何把零散问题整理成可运营的系统</h2>
+            <p class="muted">案例将进行脱敏处理。我们展示的是问题、动作和资产沉淀过程，不做夸张结果承诺。</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#assessment">评估你的业务是否适合这种运营方式</a>
+            </div>
+          </div>
+          <ul class="case-list">
+            <li><strong>背景：</strong>本地服务型企业，已有线下口碑，但线上入口分散。</li>
+            <li><strong>问题：</strong>网站信息不完整，搜索结构弱，评价和内容没有被系统管理。</li>
+            <li><strong>动作：</strong>重新梳理网站结构、优化搜索入口、规划内容和评价管理流程。</li>
+            <li><strong>沉淀：</strong>服务页面、FAQ 内容、Google 商家优化、月度复盘机制。</li>
+            <li><strong>变化：</strong>客户更容易理解业务，也更容易找到联系入口。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="section about">
+        <div>
+          <p class="section-kicker">About DDU</p>
+          <h2>DDU MEDIA 是中小企业的外包数字营销运营团队</h2>
+          <p class="lead">我们服务的不是“单次设计”或“临时推广”，而是帮助中小企业长期管理线上营销资产。对很多企业来说，自己养一个完整营销团队成本太高；但如果完全没有系统运营，网站、社媒、广告和评价又很容易分散失控。</p>
+        </div>
+        <div class="about-proof">
+          <div class="proof"><strong>统一</strong><span>网站、Google、评价、内容、广告和数据放在同一个目标下管理。</span></div>
+          <div class="proof"><strong>持续</strong><span>每月运营、复盘、调整，而不是一次性做完就结束。</span></div>
+          <div class="proof"><strong>沉淀</strong><span>把推广投入转成搜索曝光、内容资产和品牌信任。</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tight">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">FAQ</p>
+          <h2>企业主最常问的问题</h2>
+        </div>
+        <p>首页只放轻量 FAQ，完整方法论和自检内容放在 Resources，方便有 DIY 想法的客户深入阅读。</p>
+      </div>
+      <div class="faq-grid">
+        <div class="faq-card"><h3>你们是不是广告公司？</h3><p>不是传统意义上只做投放或设计的广告公司。我们更像外包数字营销运营团队，统一管理获客路径。</p></div>
+        <div class="faq-card"><h3>停止服务后之前做的还有价值吗？</h3><p>网站内容、搜索结构、评价和品牌信任会继续存在，但后续是否增长取决于是否持续维护。</p></div>
+        <div class="faq-card"><h3>可以先自己试试看吗？</h3><p>可以。Resources 会提供清单和方法论。很多企业主试过后，会更清楚外包的价值和成本。</p></div>
+      </div>
+    </section>
+
+    <section id="assessment" class="section">
+      <div class="contact">
+        <div>
+          <p class="section-kicker">Assessment</p>
+          <h2>想要建立一套持续获客的数字营销系统吗？</h2>
+          <p class="lead">留下基本信息，我们会先诊断你的网站、Google、社媒或现有线上入口，再联系你做一次初步沟通。</p>
+          <div class="qr">
+            <div class="qr-box">WeChat</div>
+            <p>也可以扫码添加微信，或通过邮件联系我们。Chatwoot 常驻右下角，可随时留言。</p>
+          </div>
+        </div>
+        <div class="form" aria-label="初步评估表单视觉稿">
+          <div class="form-row">
+            <div class="field">公司名称</div>
+            <div class="field">所在城市 / 行业</div>
+          </div>
+          <div class="form-row">
+            <div class="field">联系人</div>
+            <div class="field">电话 / 邮箱</div>
+          </div>
+          <div class="field">网站或社媒链接</div>
+          <div class="field large">目前最想解决的问题 / 备注</div>
+          <a class="btn btn-primary" href="#">提交初步评估申请</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <div>
+          <strong>DDU MEDIA</strong>
+          <p>帮助中小企业统一管理线上营销资产，让客户更容易找到你、信任你、联系你。</p>
+        </div>
+        <div class="footer-links">
+          <a href="#">首页</a>
+          <a href="#">Resources</a>
+          <a href="#">Blog</a>
+          <a href="#">隐私政策</a>
+          <a href="#">使用条款</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <a class="chatwoot" href="#assessment" aria-label="Chatwoot 留言入口">
+    <span class="chat-dot"></span>
+    <span>有问题？先留言</span>
+  </a>
+</body>
+</html>
